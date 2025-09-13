@@ -1,0 +1,21 @@
+# For FastAPI server
+fastapi
+uvicorn[standard]
+
+# Core ML libraries for prediction
+torch
+numpy
+
+# For image processing and ML utilities
+scikit-learn
+opencv-python-headless
+
+# For loading environment variables from .env file
+python-dotenv
+
+# --- Cloud SDKs ---
+# For accessing data from Google Firebase
+firebase-admin
+
+# For accessing model weights from AWS S3
+boto3

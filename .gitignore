@@ -1,0 +1,28 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info/
+
+# Virtual environments
+.venv
+
+# Trained models
+saved_models/*.pth
+
+# Data files (often large and not tracked in Git)
+data/
+sdk/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Log files
+*.log
+
+# IDE settings
+.vscode/
+.idea/
+.env

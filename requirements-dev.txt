@@ -1,0 +1,8 @@
+# Include the base requirements for prediction
+-r requirements.txt
+
+# Libraries for data analysis and exploration
+pandas
+matplotlib
+seaborn
+jupyterlab

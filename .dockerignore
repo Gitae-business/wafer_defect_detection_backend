@@ -1,0 +1,15 @@
+**/__pycache__
+**/*.pyc
+
+.git
+.gitignore
+.dockerignore
+
+# Exclude development and data files
+.venv
+.vscode
+.idea
+data/
+training/
+README.md
+*.log
